@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>jQuery Practice Page</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+  <h1>jQuery Tasks Practice</h1>
+
+  <section id="selectors">
+    <h2>Task 1: Selectors & CSS</h2>
+    <p id="text-id">This is a paragraph with ID.</p>
+    <p class="text-class">This is a paragraph with class.</p>
+    <div>Plain div tag.</div>
+  </section>
+
+  <section id="visibility">
+    <h2>Task 2: Visibility Methods</h2>
+    <p id="visibility-text">You can hide or show this text.</p>
+    <button id="hide-btn">Hide</button>
+    <button id="show-btn">Show</button>
+    <button id="toggle-btn">Toggle</button>
+  </section>
+
+  <section id="fade">
+    <h2>Task 3: Fade Methods</h2>
+    <img id="fade-image" src="raphinha.jpg" alt="Raphinha" width="250">
+    <div class="buttons">
+      <button id="fadein-btn">Fade In</button>
+      <button id="fadeout-btn">Fade Out</button>
+      <button id="fadetoggle-btn">Fade Toggle</button>
+    </div>
+  </section>
+
+  <section id="slide">
+    <h2>Task 4: Slide Methods</h2>
+    <button id="slide-toggle-btn">Toggle Panel</button>
+    <div id="panel">This is a sliding panel!</div>
+  </section>
+
+  <section id="add-remove">
+    <h2>Task 5: Add & Remove Elements</h2>
+    <ul id="item-list">
+      <li>Item 1</li>
+    </ul>
+    <button id="add-btn">Add Item</button>
+    <button id="remove-btn">Remove Last Item</button>
+  </section>
+
+  <section id="attributes">
+    <h2>Task 6: Modifying Attributes</h2>
+    <img id="attr-image" src="raphinha.jpg" alt="Raphinha" width="200">
+    <br>
+    <button id="change-img-btn">Change Image</button>
+    <p><a id="dynamic-link" href="https://ru.wikipedia.org/wiki/%D0%A0%D0%B0%D1%84%D0%B8%D0%BD%D1%8C%D1%8F_(%D1%84%D1%83%D1%82%D0%B1%D0%BE%D0%BB%D0%B8%D1%81%D1%82,_1996)" target="_blank">Wiki Raphinha</a></p>
+    <button id="change-link-btn">Change Link</button>
+  </section>
+
+  <section id="form-interaction">
+    <h2>Task 7: Form Interaction</h2>
+    <form id="info-form">
+      <input type="text" id="name" placeholder="Enter your name">
+      <input type="email" id="email" placeholder="Enter your email">
+    </form>
+    <p><strong>Live Preview:</strong></p>
+    <p>Name: <span id="live-name"></span></p>
+    <p>Email: <span id="live-email"></span></p>
+  </section>
+   <section id="animation-basic">
+    <h2>Task 8: Basic Animation</h2>
+    <div id="animate-box"></div>
+    <button id="animate-btn">Animate Box</button>
+  </section>
+
+  <section id="animation-sequence">
+    <h2>Task 9: Sequential Animations</h2>
+    <div id="sequence-box"></div>
+    <button id="sequence-btn">Run Sequence</button>
+  </section>
+
+  <section id="animation-combined">
+    <h2>Task 10: Combined Animation</h2>
+    <div id="combined-box"></div>
+    <button id="combined-btn">Combined Animation</button>
+  </section>
+
+  <section id="interactive-project">
+    <h2>Task 11: Interactive jQuery Project</h2>
+
+    <h3>1 Image Gallery</h3>
+    <div id="gallery">
+      <img src="Karim.jpg" class="thumb" alt="Karim Benzema">
+      <img src="Lewa.jpg" class="thumb" alt="Robert lewandowski">
+      <img src="Luis.jpg" class="thumb" alt="Luis Suarez">
+    </div>
+
+    <h3>2 Accordion Menu</h3>
+    <div class="accordion">
+      <h4 class="accordion-header">Karim Benzema</h4>
+      <div class="accordion-content">Karim Benzema is a French professional footballer known for his intelligence, technical skill, and finishing ability. He spent most of his career at Real Madrid, where he became one of the club’s top scorers and won multiple Champions League titles.</div>
+
+      <h4 class="accordion-header">Robert lewandowski</h4>
+      <div class="accordion-content">Robert Lewandowski is a Polish striker famous for his incredible goal-scoring record, strength, and positioning. He played for Bayern Munich and Barcelona, earning numerous awards and being considered one of the best forwards of his generation.</div>
+
+      <h4 class="accordion-header">Luis Suarez</h4>
+      <div class="accordion-content">Luis Suárez is an Uruguayan footballer known for his powerful shots, creativity, and aggressive playing style. He played for clubs like Liverpool, Barcelona, and Atlético Madrid, forming one of the most iconic attacking trios with Messi and Neymar.</div>
+    </div>
+
+    <h3>3 Bouncing Ball</h3>
+    <div id="ball-container">
+      <div id="ball"></div>
+      <button id="bounce-btn">Bounce!</button>
+    </div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
